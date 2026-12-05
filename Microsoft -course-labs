@@ -1,0 +1,25 @@
+Project MyHealthcareChart app Quality Playbook  
+App name: MyHealthcareChart where patients view the medical information and also pay 
+bills  
+Quality Assurance (QA) Responsibilities 
+• Review the app design and requirements before the coding begins. 
+• Setup the safe test environment where we can test the data using fake patient data 
+first  
+• Create the privacy guidelines and checklist to follow for the team as per the hospital 
+policies  
+Quality Control (QC) Responsibilities 
+• Running the step-by-step tests at the login page, medical record page and billing 
+page  
+• Log the bugs with the screenshot if the payment fails  
+• Will run the tests again to check if the bugs are fixed properly and app is running 
+properly  
+Our Guiding Principles 
+1. Early testing: We involve QA during this phase to catch the mistakes during planning 
+phase so that it remains cost effective and also helps in reducing the time to solve 
+the issue.  
+2. Testing is context dependent: The app handles the sensitive information about 
+patients so we prioritize financial transactions, security and accuracy over the 
+designing of the app details  
+3. Beware of the pesticide paradox: Running the same tests repeatedly stops from 
+finding the new issues, so we will regularly change the dummy patient data and 
+payment scenarios. 
